@@ -1,0 +1,10 @@
+{
+  "Name": "The Mail Insight",
+  "Author": "John Peters (you know, the farmer?)",
+  "Version": "1.0.0",
+  "Description": "Show more information in Letters collection hover text.",
+  "UniqueID": "JohnPeters.TheMailInsight",
+  "EntryDll": "TheMailInsight.dll",
+  "MinimumApiVersion": "3.0.0",
+  "UpdateKeys": [ "Nexus:50392" ]
+}
