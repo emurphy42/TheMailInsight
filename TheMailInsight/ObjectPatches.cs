@@ -31,7 +31,7 @@ namespace TheMailInsight
                     letterText = Dialogue.applyGenderSwitch(Game1.player.Gender, letterText, altTokenOnly: true);
                     if (letterText.Length > ModConfig.MaxBodyLength)
                     {
-                        letterText = letterText.Substring(0, ModConfig.MaxBodyLength);
+                        letterText = letterText.Substring(0, ModConfig.MaxBodyLength) + "...";
                     }
                     
                     // base game value is "<ID> true <name>"
