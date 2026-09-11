@@ -17,7 +17,10 @@ namespace TheMailInsight
             {
                 foreach (var textureComponent in textureComponentPage)
                 {
-                    ModInstance.Monitor.Log($"Original data = {textureComponent.name}", LogLevel.Trace);
+                    if (ModInstance.Monitor.IsVerbose)
+                    {
+                        ModInstance.Monitor.Log($"Original data = {textureComponent.name}", LogLevel.Trace);
+                    }
 
                     var positionOfFirstSpace = textureComponent.name.IndexOf(' ');
                     var positionOfSecondSpace = textureComponent.name.IndexOf(' ', positionOfFirstSpace + 1);
@@ -39,7 +42,10 @@ namespace TheMailInsight
                         + (ModConfig.ShowInternalID ? $"({letterId}) " : "")
                         + $"- {letterText}";
 
-                    ModInstance.Monitor.Log($"Adjusted data = {textureComponent.name}", LogLevel.Trace);
+                    if (ModInstance.Monitor.IsVerbose)
+                    {
+                        ModInstance.Monitor.Log($"Adjusted data = {textureComponent.name}", LogLevel.Trace);
+                    }
                 }
             }
         }
