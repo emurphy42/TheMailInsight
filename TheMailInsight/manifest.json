@@ -1,7 +1,7 @@
 {
   "Name": "The Mail Insight",
   "Author": "John Peters (you know, the farmer?)",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "Description": "Show more information in Letters collection hover text.",
   "UniqueID": "JohnPeters.TheMailInsight",
   "EntryDll": "TheMailInsight.dll",
